@@ -58,3 +58,7 @@ echo 'Minecraft Cape URL: ' . $profile->capes()[0]->url();
 ## Info
 
 If you want to check all the [MS Auth Scheme]("https://wiki.vg/Microsoft_Authentication_Scheme").
+## License
+
+[MIT](LICENSE), (c) Brian Perret and Arffornia contributors.
+Original art of the Arffornia projects is CC BY 4.0, see the LICENSE-ASSETS file of the repository that holds it.
